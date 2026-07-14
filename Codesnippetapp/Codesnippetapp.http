@@ -1,0 +1,6 @@
+@Codesnippetapp_HostAddress = http://localhost:5023
+
+GET {{Codesnippetapp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
